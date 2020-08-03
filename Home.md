@@ -16,9 +16,14 @@ Place “[nextkiwichat]” shortcode in your pages or posts.
 
 Edit nextkiwichat.php 
 
-`'width'		=> '100%',
-		'height'	=> '550px',
-		'plugins'	=> 'conference',
-		'host'	=> 'irc.freenode.com',
-		'channel'	=> '#lobby',
-		'theme'	    => 'sky'`
+## Change
+`width & height the chat size`
+`plugins = conference Integrates the Jitsi Meet conference software into KiwiIRC.`
+`host = your irc server`
+`channel = your chat channel`
+`theme = color style of your chat room: sky radioactive dark nightswatch osprey coffee`
+
+`$nick = __('User??', 'nextchat'); User?? = default username - registered users will have their username`
+
+Place  **[nextkiwichat]**  shortcode in your pages or posts.
+
