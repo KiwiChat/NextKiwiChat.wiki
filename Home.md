@@ -10,7 +10,7 @@ Activate the plugin through the “Plugins” menu in WordPress.
 Place “[nextkiwichat]” shortcode in your pages or posts.
 
 ### releases https://github.com/KiwiChat/NextKiwiChat/archive/1.0.zip
-
+### [download](https://kiwichat.github.io/wordpress/plugins/nextkiwichat.zip)
 
 ## Settings
 
@@ -26,4 +26,3 @@ Edit nextkiwichat.php
 `$nick = __('User??', 'nextkiwichat'); User?? = default username - registered users will have their username`
 
 Place  **[nextkiwichat]**  shortcode in your pages or posts.
-
