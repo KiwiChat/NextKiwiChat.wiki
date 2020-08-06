@@ -1,7 +1,7 @@
 # Welcome to the NextKiwiChat wiki!
 
 ### Allows you to embed a KiwiIRC IRC client with a shortcode.
-
+## Demo https://kiwichat.ml/demo-nextkiwichat
 ## Installation
 Simply download and extract it into your plugins folder.
 Configure your settings in the nextkiwichat.php
