@@ -26,3 +26,5 @@ Edit nextkiwichat.php
 `$nick = __('User??', 'nextkiwichat'); User?? = default username - registered users will have their username`
 
 Place  **[nextkiwichat]**  shortcode in your pages or posts.
+
+Advanced Settings: (no need to edit the code) `[nextkiwichat width="100%" height="550px" server="irc.freenode.com" channel="#code" theme="radioactive"]`
